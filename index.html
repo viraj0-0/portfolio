@@ -7,6 +7,218 @@
     <link rel="stylesheet" href="portstyle.css">
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;700&family=Syncopate:wght@700&display=swap" rel="stylesheet">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <style>
+        :root {
+    --bg-dark: #0a0a0c;
+    --accent: #a8ffcc;
+    --text-main: #ffffff;
+    --text-dim: #a0a0a0;
+    --border: rgba(168, 255, 204, 0.3);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: 'Space Grotesk', sans-serif;
+    line-height: 1.4;
+    /* Increased base size */
+    font-size: 20px; 
+}
+
+.background-glow {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: radial-gradient(circle at 10% 10%, #13241a 0%, #0a0a0c 50%);
+    z-index: -1;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* Nav Scaling */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 5%;
+    font-family: 'Syncopate', sans-serif;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 5px;
+    color: var(--accent);
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-dim);
+    font-size: 1rem;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+/* Hero Section - MASSIVE TEXT */
+.hero {
+    padding: 150px 0;
+}
+
+.hero-tag {
+    color: var(--accent);
+    font-weight: bold;
+    letter-spacing: 4px;
+    font-size: 1.2rem;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.glitch {
+    font-family: 'Syncopate', sans-serif;
+    font-size: clamp(3rem, 12vw, 8rem); /* Fluid massive text */
+    line-height: 0.9;
+    margin-left: -5px; /* Alignment fix */
+    margin-bottom: 30px;
+}
+
+.hero-sub {
+    font-size: 2rem;
+    color: var(--text-dim);
+    max-width: 800px;
+}
+
+/* Section Styling */
+.section {
+    padding: 120px 0;
+}
+
+.section-title {
+    font-family: 'Syncopate', sans-serif;
+    font-size: 1.2rem;
+    color: var(--accent);
+    margin-bottom: 60px;
+    letter-spacing: 5px;
+}
+
+.big-text {
+    font-size: 2.5rem; /* Large impact paragraph */
+    font-weight: 300;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 60px;
+    border-left: 4px solid var(--accent);
+}
+
+/* Stack Grid */
+.stack-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.stack-category h3 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: var(--accent);
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.tags span {
+    font-size: 1.3rem;
+    padding: 10px 25px;
+    border: 1px solid var(--border);
+    background: rgba(168, 255, 204, 0.05);
+}
+
+/* Timeline */
+.timeline-item {
+    padding-bottom: 60px;
+    border-left: 2px solid var(--border);
+    padding-left: 40px;
+}
+
+.timeline-item h3 {
+    font-size: 2.2rem;
+}
+
+.timeline-item p {
+    font-size: 1.4rem;
+    color: var(--text-dim);
+}
+
+.year {
+    color: var(--accent);
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+/* Contact Massive Link */
+.massive-link {
+    font-family: 'Syncopate', sans-serif;
+    font-size: clamp(2rem, 6vw, 5rem);
+    text-decoration: none;
+    color: var(--text-main);
+    transition: 0.4s;
+    display: inline-block;
+}
+
+.download-trigger {
+    background: transparent;
+    border: 1px solid #00f3ff;
+    color: #00f3ff;
+    padding: 10px 20px;
+    font-family: 'Space Grotesk', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 20px;
+}
+
+.download-trigger:hover {
+    background: #00f3ff;
+    color: #000;
+    box-shadow: 0 0 15px #00f3ff;
+}
+.section { page-break-before: always; }
+.contact-area {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.contact-divider {
+    color: #00f3ff; /* Or your accent color */
+    font-family: 'Space Grotesk', monospace;
+    opacity: 0.5;
+    font-size: 1.2rem;
+}
+
+.massive-link {
+    display: block;
+    text-decoration: none;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.massive-link:hover {
+    transform: translateX(10px);
+    color: #00f3ff;
+}
+        </style>
 </head>
 <body>
 
@@ -120,4 +332,5 @@
     });
 </script>
 </body>
+
 </html>
