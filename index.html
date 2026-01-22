@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viraj Prasad | ARCHITECT</title>
+    <link rel="stylesheet" href="portstyle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;700&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+    <div class="background-glow"></div>
+
+    <nav>
+        
+        <div class="logo">SYS<span>_</span>CORE</div>
+        <ul class="nav-links">
+            <li><button id="download-btn" class="download-trigger">// GENERATE_PDF</button></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#stack">Stack</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <span class="hero-tag">// FULL-STACK ARCHITECT</span>
+            <h1 class="glitch">Viraj Prasad</h1>
+            <p class="hero-sub">Designing the digital frontier through code and precision.</p>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">01. MISSION</h2>
+            <div class="glass-card big-text">
+                I specialize in building clean, functional websites that focus on user experience. With a background in both design and code, I bridge the gap between aesthetics and functionality.
+            </div>
+        </div>
+    </section>
+
+    <section id="stack" class="section">
+        <div class="container">
+            <h2 class="section-title">02. TECH_STACK</h2>
+            <div class="stack-grid">
+                <div class="stack-category">
+                    <h3>Frontend</h3>
+                    <div class="tags">
+                        <span>React</span><span>Next.js</span><span>TypeScript</span><span>Tailwind</span><span>Three.js</span>
+                    </div>
+                </div>
+                <div class="stack-category">
+                    <h3>Backend</h3>
+                    <div class="tags">
+                        <span>Node.js</span><span>Python</span><span>PostgreSQL</span><span>GraphQL</span><span>Docker</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">03. EDUCATION</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="year">2023 — 2026</span>
+                    <h3>Diploma Computer Science</h3>
+                    <p>bharti vidyapeeth Institute of Technology</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">2020</span>
+                    <h3>UI/UX Specialization</h3>
+                    <p>Meta Professional Certification</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">04. CONTACT</h2>
+            <div class="contact-area">
+                <a href="mailto:virajprasad67@gmail.com" class="massive-link">viraj67@gmail.com</a>
+                
+                <div class="contact-divider">//</div> 
+                
+                <a href="tel:+911234567890" class="massive-link">+91 12345 67890</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 // PROTOCOL: PORTFOLIO_V3</p>
+    </footer>
+<script>
+    document.getElementById('download-btn').addEventListener('click', function () {
+        const element = document.body; // Downloads the whole page
+        const options = {
+            margin: 0,
+            filename: 'Viraj_Prasad_Portfolio.pdf',
+            image: { type: 'jpeg', quality: 0.98 },
+            html2canvas: { 
+                scale: 2, 
+                useCORS: true, 
+                backgroundColor: '#0a0a0a' // Matches your likely dark theme
+            },
+            jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+        };
+
+        // Hide the button during download so it doesn't appear in the PDF
+        this.style.display = 'none';
+        
+        html2pdf().set(options).from(element).save().then(() => {
+            this.style.display = 'block'; // Show button again after save
+        });
+    });
+</script>
+</body>
+</html>
